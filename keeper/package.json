@@ -1,0 +1,23 @@
+{
+  "name": "ansem-buyback-keeper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Permissionless crank for the ansem_buyback program (collect fees, liquidate deposits, buy $ANSEM, burn).",
+  "type": "commonjs",
+  "scripts": {
+    "crank": "ts-node src/crank.ts",
+    "crank:once": "ONCE=1 ts-node src/crank.ts",
+    "addresses": "ts-node src/addresses.ts"
+  },
+  "dependencies": {
+    "@pump-fun/pump-sdk": "^1.36.0",
+    "@pump-fun/pump-swap-sdk": "^1.0.0",
+    "@solana/spl-token": "^0.4.6",
+    "@solana/web3.js": "^1.95.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.0"
+  }
+}

@@ -1,0 +1,15 @@
+[package]
+name = "pdagrind"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sha2 = "0.10"
+curve25519-dalek = "4"
+rayon = "1"
+bs58 = "0.5"
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+lto = true

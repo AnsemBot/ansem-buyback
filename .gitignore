@@ -1,0 +1,21 @@
+# Rust / Anchor
+target/
+**/*.rs.bk
+
+# JS
+node_modules/
+keeper/dist/
+.env
+
+# Solana keypairs — NEVER commit these
+*.json
+!Anchor.toml
+!keeper/package.json
+!keeper/tsconfig.json
+!package.json
+!tsconfig.json
+.anchor/
+test-ledger/
+
+# localnet fork test artifacts
+.localnet/
